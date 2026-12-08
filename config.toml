@@ -22,7 +22,7 @@ build-mode = "both"
 version = "21.35.448"
 apkmirror-dlurl = "https://www.apkmirror.com/apk/google-inc/youtube"
 archive-dlurl = "https://archive.org/download/jhc-apks/apks/com.google.android.youtube"
-patcher-args="-e 'Custom branding' -OcustomName=YouTube -OcustomIcon=..."
+patcher-args="-d 'Custom branding' -OcustomName=YouTube -OcustomIcon=..."
 
 # https://github.com/j-hc/revanced-magisk-module/issues/554
 [YouTube-Music-RVX]
